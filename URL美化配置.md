@@ -7,9 +7,9 @@ URL美化
 
 # 隐藏入口文件
 Nginx位置
-****location / {****
-    ****try_files $uri $uri/ /index.php?$args;****
-****}****
+location / {
+    try_files $uri $uri/ /index.php?$args;
+}
 
 Apache配置文件（放在入门文件同级目录）
 RewriteEngine on
