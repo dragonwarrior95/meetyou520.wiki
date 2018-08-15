@@ -12,7 +12,7 @@ location / {
 }
 
 #Apache配置文件（放在入门文件同级目录）
-`RewriteEngine on`
+`RewriteEngine on\n`
 `#如果是一个目录或者文件，就访问目录或文件`
 `RewriteCond %{REQUEST_FILENAME} !-d`
 `#如果文件存在，就直接访问文件，不进行下面的RewriteRule`
