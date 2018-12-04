@@ -25,4 +25,7 @@
 # 五、nginx卸载
 * yum remove nginx
 
+# 六、php卸载
+* rpm -qa | grep php
+* rpm -e [上面查出来的包名]
 PS：参考链接[linux LNMP环境搭建](https://my.oschina.net/silents/blog/1616103)
