@@ -1,9 +1,9 @@
 URL美化
-### 一般情况下，Yii应用生成和接受形如http://www.domain.com/index.php?r=post/view&id=1的URL。这个URL分成几个部分：
-### 表示主机信息的http://www.domain.com
-### 表示入口脚本的index.php
-### 表示路由的r=post/view
-### 表示普通查询参数的id=1
+* 一般情况下，Yii应用生成和接受形如http://www.domain.com/index.php?r=post/view&id=1的URL。这个URL分成几个部分：
+* 表示主机信息的http://www.domain.com
+* 表示入口脚本的index.php
+* 表示路由的r=post/view
+* 表示普通查询参数的id=1
 
 # 隐藏入口文件
 Nginx位置<br>
